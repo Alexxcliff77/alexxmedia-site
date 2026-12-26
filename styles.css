@@ -44,3 +44,7 @@ header{height:132px;display:flex;align-items:center;justify-content:space-betwee
 .testimonial-source a{text-decoration:underline;text-decoration-color:var(--ruby);text-underline-offset:4px}
 @media(max-width:800px){.testimonial-grid{grid-template-columns:1fr}.testimonial-card{padding:24px}}
 @media(max-width:520px){.testimonial-card{padding:20px}.testimonial-preview{font-size:18px}}
+
+/* 2027 logo opening — homepage only */
+.logo-opening{width:100%;margin:0;padding:0;background:#000;overflow:hidden}
+.logo-opening-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000}
